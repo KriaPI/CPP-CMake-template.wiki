@@ -1,1 +1,1 @@
-Before starting, make sure all [requirements](https://github.com/KriaPI/CPP-CMake-template/wiki/Commands) are met. See [commands](https://github.com/KriaPI/CPP-CMake-template/wiki/Commands) for information about building, testing and running optional tools.  
+Before starting, make sure all [requirements](https://github.com/KriaPI/CPP-CMake-template/wiki/Requirements) are met. See [commands](https://github.com/KriaPI/CPP-CMake-template/wiki/Commands) for information about building, testing and running optional tools.  
