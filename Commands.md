@@ -13,15 +13,15 @@ where "preset name" should be replaced with any of the presets listed when runni
 
 
 ## Useful commands
-List all tests
+List all tests:
 
     ctest --test-dir build --show-only
 
-Run all tests
+Run all tests:
 
     ctest --test-dir build
 
-Run a single test
+Run a single test:
 
     ctest --test-dir build -R <test name>
 
