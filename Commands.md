@@ -1,16 +1,32 @@
+
 ## Building
-To configure the project, it is recommended to use a preset. Type
+It is recommended to use a preset to configure the project. Type
 
-    cmake --preset <presetName>
+    cmake --preset <preset name>
 
-where "presetName" should be replaced with any of the presets listed when running `cmake --list-presets`. To compile everything after configuration, type
+where "preset name" should be replaced with any of the presets listed when running `cmake --list-presets`. To compile everything after configuration, type
 
-    cmake --build build
+    cmake --build <build directory>
+
+> **_NOTE:_** `<build folder>` is the generated directory's name and that we shall assume that `<build folder>` has been set to `build`. If you prefer a different name for the build directory, replace every instance of "build" (that refers to a directory name) within the commands listed here.    
+
+
 
 ## Useful commands
-Run tests
+List all tests
+
+    ctest --test-dir build --show-only
+
+Run all tests
 
     ctest --test-dir build
+
+Run a single test
+
+    ctest --test-dir build -R <test name>
+
+
+> **_NOTE:_** -R is actually used for regular expression matching, but you can specify the name of a test because it is a valid regular expression.
 
 Generate test coverage (__only when using GCC, Gcov and Gcovr__): 
 
