@@ -1,5 +1,3 @@
-* Introduction
-* Enabling sanitizers
-* notes
+Sanitizers such as _AddressSanitizer_, _UndefinedBehaviorSanitizer_ and _ThreadSanitizer_ can be useful when tracking down bugs. To enable them within your project, set the CMake cache variables `ENABLE_ASAN`, `ENABLE_UBSAN and `ENABLE_TSAN` to `ON`. This can be done by adding `-D<cache variable name>=ON` or using [ccmake](https://cmake.org/cmake/help/latest/manual/ccmake.1.html) on unix platforms. 
 
-This template supports the use of _AddressSanitizer_, _UndefinedBehaviorSanitizer_ and _ThreadSanitizer_. These can be enabled by changing the Cmake cache variables `ENABLE_ASAN`, `ENABLE_UBSAN` and `ENABLE_TSAN` to `ON`. Note that MSVC only supports AddressSanitizer.
+> _**NOTE**_: this template supports the use of _AddressSanitizer_, _UndefinedBehaviorSanitizer_ and _ThreadSanitizer_. Memory sanitizer is not supported and compilers on Windows operating systems may not support some of the mentioned sanitizers.
