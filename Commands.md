@@ -8,7 +8,7 @@ where "preset name" should be replaced with any of the presets listed when runni
 
     cmake --build <build directory>
 
-> **_NOTE:_** `<build folder>` is the generated directory's name and that we shall assume that `<build folder>` has been set to `build`. If you prefer a different name for the build directory, replace every instance of "build" (that refers to a directory name) within the commands listed here.    
+> **_NOTE:_** `<build folder>` is the generated directory's name and it is assumed here that `<build folder>` has been set to `build`. If you prefer a different name for the build directory, replace every instance of "build" (that refers to a directory name) within the commands listed here.    
 
 
 
