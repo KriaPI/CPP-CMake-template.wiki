@@ -1,5 +1,5 @@
 ## Building
-To configure the project, it is recommended to use a preset, type
+To configure the project, it is recommended to use a preset. Type
 
     cmake --preset <presetName>
 
